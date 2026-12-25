@@ -1,5 +1,7 @@
 # AB07 · Bus service simulation
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 A discrete-event simulation comparing five bus service scenarios across 150 Arena replications, with paired analysis in Python.
 
 **Where would an extra bus help most?** In the simulated evening window, an extra departure reduced mean OSB waiting time by 6.27 minutes. At ABÜ, allowing eligible passengers to use two additional routes reduced the mean wait by 3.37 minutes but increased their mean time to the centre by 5.60 minutes. The choice depends on which outcome matters.
